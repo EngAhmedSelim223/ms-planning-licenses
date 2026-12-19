@@ -1,0 +1,14 @@
+{
+ "revoked": [
+  {
+   "id": "Lom7RVbK",
+   "at": 1797686233937
+  },
+  {
+   "id": "lMTVgx9J",
+   "at": 1797686225004
+  }
+ ],
+ "issued": 1797686244658,
+ "sig": "QnopzWCM6ASGloNc9Y9NqJg8PBbnSECZVJJ43P81pPl_HpyXfTguln071io7TcZ5nMxEDZp1ANWu8kDRNZcNDg"
+}
